@@ -558,7 +558,7 @@
                     "div",
                     {
                       staticClass:
-                        "relative bg-gradient-s s:rounded-[2rem] s:rounded-tl-none s:border-[.5rem] s:border-t-0 s:border-black s:p-20 mt-30 s:mt-0",
+                        "hidden relative bg-gradient-s s:rounded-[2rem] s:rounded-tl-none s:border-[.5rem] s:border-t-0 s:border-black s:p-20 mt-30 s:mt-0",
                     },
                     [
                       s("BaseButton", {

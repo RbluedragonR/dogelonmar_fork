@@ -10203,9 +10203,6 @@
                                             to: "/collaborations"
                                         }
                                     ]
-                                }, {
-                                    title: "Apparel",
-                                    to: "https://shop.dogelonmars.com/"
                                 }
                             ],
                             menuSmall: [
@@ -10235,9 +10232,6 @@
                                             to: "/gifs"
                                         }
                                     ]
-                                }, {
-                                    title: "Apparel",
-                                    to: "https://shop.dogelonmars.com/"
                                 }
                             ],
                             active: !1

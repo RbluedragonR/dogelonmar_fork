@@ -713,8 +713,8 @@ __NUXT_JSONP__("/", (function (
                             tag: "AI Creator",
                             text: "Imagine any scene of Dogelon Mars to help him explore the vast universe.",
                             link: {
-                                label: "Try it out",
-                                to: "https:\u002F\u002Fai.dogelonmars.com\u002F"
+                                label: "Coming Soon",
+                                to: ""
                             },
                             image: {
                                 url: "https:\u002F\u002Fwww.datocms-assets.com\u002F127694\u002F1713977085-card-test" +
@@ -885,8 +885,8 @@ __NUXT_JSONP__("/", (function (
                             text: "Matching outfits are a requirement for this space travel crew. Make sure you g" +
                                     "et Edition 1 items while supplies last!",
                             link: {
-                                label: "Shop Now",
-                                to: "https:\u002F\u002Fshop.dogelonmars.com\u002F"
+                                label: "Coming Soon",
+                                to: ""
                             },
                             image: {
                                 url: "https:\u002F\u002Fwww.datocms-assets.com\u002F127694\u002F1714052117-apparel.j" +

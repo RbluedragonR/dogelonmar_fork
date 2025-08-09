@@ -75,10 +75,6 @@ O) {
                             id: "HRgjtRpVS0-XbyOTrdRnww",
                             label: "Media",
                             to: "\u002Fmedia"
-                        }, {
-                            id: "GqHYHxbPSIq4TgBKRzKOog",
-                            label: "Apparel",
-                            to: "https:\u002F\u002Fshop.dogelonmars.com\u002F"
                         }
                     ],
                     highlightTag: "Now Live",
